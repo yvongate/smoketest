@@ -102,7 +102,7 @@ export default function LandingPage() {
                 <h2
                   className={`text-3xl font-bold tracking-tighter sm:text-5xl text-white`}
                 >
-                  Plus aucune excuse pour apprendre
+                  Plus aucune excuse pour ne pas apprendre
                 </h2>
                 <p className="mx-auto max-w-[600px] text-gray-200 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                   Soyez parmi les premiers à essayer notre outil !
